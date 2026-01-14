@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Path Runner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Header with Timer and Score -->
+        <header class="game-header">
+            <div class="progress-indicator">
+                <div class="progress-label">Progress</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text" id="progressText">0/10</div>
+            </div>
+            
+            <div class="header-center">
+                <h1 class="game-title">Number Path Runner</h1>
+            </div>
+            
+            <div class="timer-container">
+                <div class="timer-label">Time</div>
+                <div class="timer-circle" id="timerCircle">
+                    <span class="timer-value" id="timerValue">60</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Question Card -->
+        <div class="question-container">
+            <div class="question-card">
+                <div class="question-text" id="questionText">Which answer makes 5 + 3?</div>
+            </div>
+        </div>
+
+        <!-- Game Area -->
+        <div class="game-area">
+            <!-- Character (will move along path) -->
+            <div class="character" id="character">
+                <div class="character-avatar">🏃</div>
+            </div>
+
+            <!-- Tile Path -->
+            <div class="path-container">
+                <div class="tile-path" id="tilePath">
+                    <!-- Tiles will be generated dynamically -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Score Display -->
+        <div class="score-container">
+            <div class="score-display">
+                <div class="score-label">Score</div>
+                <div class="score-value" id="scoreValue">0</div>
+            </div>
+            <div class="combo-display" id="comboDisplay">
+                <span class="combo-label">Combo</span>
+                <span class="combo-value" id="comboValue">x1</span>
+            </div>
+        </div>
+
+        <!-- Game Over / Results Modal -->
+        <div class="modal-overlay" id="modalOverlay">
+            <div class="modal-content">
+                <h2 class="modal-title" id="modalTitle">Game Over!</h2>
+                <div class="modal-body">
+                    <div class="final-score">
+                        <div class="final-score-label">Final Score</div>
+                        <div class="final-score-value" id="finalScoreValue">0</div>
+                    </div>
+                    <div class="game-stats" id="gameStats"></div>
+                </div>
+                <button class="btn-primary" id="restartButton">Play Again</button>
+            </div>
+        </div>
+
+        <!-- Start Screen -->
+        <div class="start-screen" id="startScreen">
+            <div class="start-content">
+                <h1 class="start-title">Number Path Runner</h1>
+                <p class="start-subtitle">Solve math problems to reach the end!</p>
+                <button class="btn-primary btn-large" id="startButton">Start Game</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
+
